@@ -1,4 +1,4 @@
-# Movie Watch 🎬
+![](https://github.com/SE-Fall2024/MovieRecommender/blob/master/asset/watched.png)# Movie Watch 🎬
 
 ## Introduction
 Get ready to hit play, movie buffs! Welcome to _**Movie Watch**_ 🎥– your ultimate movie tracker, personalized guide, and cinematic muse all in one.
