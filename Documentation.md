@@ -7,12 +7,21 @@ Settle in with some popcorn and prepare for a fully custom movie experience. Mov
 
 ###The Movie Match platform offers a suite of features designed to enhance your movie-watching experience, providing everything from tracking your watched movies to delivering dynamic recommendations.  
 
-* ## Watch History
+* ## 📝Watch History
 Keep a comprehensive log of all the movies you've watched with the Watch History feature. Every movie you mark as watched is recorded here, with the date viewed. It’s perfect forseeing how your movie journey has evolved over time.
 ![](https://github.com/SE-Fall2024/MovieRecommender/blob/master/asset/watched.png)
 
-* ## Watchlist
+* ## 🔖Watchlist
 Easily add movies to your Watchlist for later viewing.All saved movies are organized in one place, making it simple to track what you plan to watch.
+![](https://github.com/SE-Fall2024/MovieRecommender/blob/master/asset/watchlist.png)
+
+* ## 🎬 Dynamic Movie Recommendations
+Get personalized Dynamic Movie Recommendations based on your likes and watch history.
+![](https://github.com/SE-Fall2024/MovieRecommender/blob/master/asset/recc.png)
+
+* ##📄 Extended Movie Details
+Dive deeper into each movie with Extended Movie Details, including genre, cast, director, release date, and a detailed synopsis. The organized details help you make informed viewing decisions and discover new titles.
+![](https://github.com/SE-Fall2024/MovieRecommender/blob/master/asset/Details.png)
 
 
 
