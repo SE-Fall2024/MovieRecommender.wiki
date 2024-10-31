@@ -1,4 +1,4 @@
-## Welcome to the _**MovieMatch **_Wiki!
+## Welcome to the _**MovieMatch**_ Wiki!
 
 Our system suggests movies tailored to a user’s preferences by analyzing their previously liked movies and factoring in movies that similar users have enjoyed. This approach ensures each recommendation aligns closely with the user’s unique taste.
 
