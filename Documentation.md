@@ -11,9 +11,9 @@ Settle in with some popcorn and prepare for a fully custom movie experience. Mov
 Keep a comprehensive log of all the movies you've watched with the Watch History feature. Every movie you mark as watched is recorded here, with the date viewed. It’s perfect forseeing how your movie journey has evolved over time.
 ![](https://github.com/SE-Fall2024/MovieRecommender/blob/master/asset/watched.png)
 
-* ## 🔖Watchlist
-Easily add movies to your Watchlist for later viewing.All saved movies are organized in one place, making it simple to track what you plan to watch.
-![](https://github.com/SE-Fall2024/MovieRecommender/blob/master/asset/watchlist.png)
+* ## 🔖Wishlist
+Easily add movies to your Wishlist for later viewing.All saved movies are organized in one place, making it simple to track what you plan to watch.
+![]https://github.com/SE-Fall2024/MovieRecommender/blob/master/asset/wish.png
 
 * ## 🎬 Dynamic Movie Recommendations
 Get personalized Dynamic Movie Recommendations based on your likes and watch history.
