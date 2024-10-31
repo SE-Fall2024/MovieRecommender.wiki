@@ -13,7 +13,7 @@ Keep a comprehensive log of all the movies you've watched with the Watch History
 
 * ## 🔖Wishlist
 Easily add movies to your Wishlist for later viewing.All saved movies are organized in one place, making it simple to track what you plan to watch.
-![]https://github.com/SE-Fall2024/MovieRecommender/blob/master/asset/wish.png
+![](https://github.com/SE-Fall2024/MovieRecommender/blob/master/asset/wish.png)
 
 * ## 🎬 Dynamic Movie Recommendations
 Get personalized Dynamic Movie Recommendations based on your likes and watch history.
