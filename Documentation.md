@@ -1,4 +1,4 @@
-![](https://github.com/SE-Fall2024/MovieRecommender/blob/master/asset/watched.png)# Movie Watch 🎬
+# Movie Watch 🎬
 
 ## Introduction
 Get ready to hit play, movie buffs! Welcome to _**Movie Watch**_ 🎥– your ultimate movie tracker, personalized guide, and cinematic muse all in one.
@@ -9,8 +9,7 @@ Settle in with some popcorn and prepare for a fully custom movie experience. Mov
 
 * ## Watch History
 Keep a comprehensive log of all the movies you've watched with the Watch History feature. Every movie you mark as watched is recorded here, with the date viewed. It’s perfect forseeing how your movie journey has evolved over time.
-
-asset/watched.png![](asset/watched.png)
+![](https://github.com/SE-Fall2024/MovieRecommender/blob/master/asset/watched.png)
 
 
 
